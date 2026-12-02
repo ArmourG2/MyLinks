@@ -1,0 +1,13 @@
+{
+  "0": "Product Spec & Roadmap",
+  "1": "M0 Scaffold & Shared Entry",
+  "3": "Cross-Platform Tests",
+  "4": "Compose UI Imports",
+  "5": "Expect/Actual Platform Layer",
+  "6": "Android Entry Point",
+  "7": "Gradle Wrapper",
+  "8": "Gradle Target Config",
+  "9": "Desktop Packaging Config",
+  "10": "Root Build Config",
+  "11": "Settings & Module Wiring"
+}

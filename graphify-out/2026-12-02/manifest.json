@@ -1,0 +1,170 @@
+{
+  "androidApp/build.gradle.kts": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936301,
+    "ast_hash": "2f0288925764bdf380ba28eb09107511",
+    "semantic_hash": "2f0288925764bdf380ba28eb09107511"
+  },
+  "androidApp/src/main/kotlin/org/amrg2/mylinks/MainActivity.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936382,
+    "ast_hash": "1a274e0855aede274a13ae7e05196e12",
+    "semantic_hash": "1a274e0855aede274a13ae7e05196e12"
+  },
+  "build.gradle.kts": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936435,
+    "ast_hash": "f91108e901c1215f4bd93cf47c9315b1",
+    "semantic_hash": "f91108e901c1215f4bd93cf47c9315b1"
+  },
+  "desktopApp/build.gradle.kts": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.793647,
+    "ast_hash": "6bf83ef7fca3507f67355051dd6df32c",
+    "semantic_hash": "6bf83ef7fca3507f67355051dd6df32c"
+  },
+  "desktopApp/src/main/kotlin/org/amrg2/mylinks/main.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936502,
+    "ast_hash": "5ef75abc5746efd6224b5328a7868f63",
+    "semantic_hash": "5ef75abc5746efd6224b5328a7868f63"
+  },
+  "gradlew": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936535,
+    "ast_hash": "45bf2667b1fbec0e07e42808dc662b6b",
+    "semantic_hash": "45bf2667b1fbec0e07e42808dc662b6b"
+  },
+  "iosApp/iosApp/Assets.xcassets/AccentColor.colorset/Contents.json": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936568,
+    "ast_hash": "88cd26db3e6a44fc46b1d81444089bbc",
+    "semantic_hash": "88cd26db3e6a44fc46b1d81444089bbc"
+  },
+  "iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936597,
+    "ast_hash": "807b26573e0d8b35fa8fea89f5fc713e",
+    "semantic_hash": "807b26573e0d8b35fa8fea89f5fc713e"
+  },
+  "iosApp/iosApp/Assets.xcassets/Contents.json": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936635,
+    "ast_hash": "afeb3bfa4cfb0884ca431ffe27a35432",
+    "semantic_hash": "afeb3bfa4cfb0884ca431ffe27a35432"
+  },
+  "iosApp/iosApp/ContentView.swift": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936668,
+    "ast_hash": "7af742fb4730c3d49e27c73cf94d131c",
+    "semantic_hash": "7af742fb4730c3d49e27c73cf94d131c"
+  },
+  "iosApp/iosApp/Preview Content/Preview Assets.xcassets/Contents.json": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936697,
+    "ast_hash": "afeb3bfa4cfb0884ca431ffe27a35432",
+    "semantic_hash": "afeb3bfa4cfb0884ca431ffe27a35432"
+  },
+  "iosApp/iosApp/iOSApp.swift": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936735,
+    "ast_hash": "f6a01e7c9aa7a979c4ef926df57fe088",
+    "semantic_hash": "f6a01e7c9aa7a979c4ef926df57fe088"
+  },
+  "settings.gradle.kts": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936769,
+    "ast_hash": "2feeadc6c8cff0ec440b7d64bc3c89a4",
+    "semantic_hash": "2feeadc6c8cff0ec440b7d64bc3c89a4"
+  },
+  "shared/build.gradle.kts": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936797,
+    "ast_hash": "2df6a1fc12473b55850873f93fca0404",
+    "semantic_hash": "2df6a1fc12473b55850873f93fca0404"
+  },
+  "shared/src/androidHostTest/kotlin/org/amrg2/mylinks/SharedLogicAndroidHostTest.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.793683,
+    "ast_hash": "3da0dfb62339a439462b5e17f9b19a99",
+    "semantic_hash": "3da0dfb62339a439462b5e17f9b19a99"
+  },
+  "shared/src/androidMain/kotlin/org/amrg2/mylinks/Platform.android.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936854,
+    "ast_hash": "4579ebdf52b0d7f67f3f140fcc0018d4",
+    "semantic_hash": "4579ebdf52b0d7f67f3f140fcc0018d4"
+  },
+  "shared/src/commonMain/kotlin/org/amrg2/mylinks/App.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936883,
+    "ast_hash": "f9fcd839c974c76e5458b5e29b9e9015",
+    "semantic_hash": "f9fcd839c974c76e5458b5e29b9e9015"
+  },
+  "shared/src/commonMain/kotlin/org/amrg2/mylinks/Greeting.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936912,
+    "ast_hash": "9670b49c14dcb5debddda38bb62829f8",
+    "semantic_hash": "9670b49c14dcb5debddda38bb62829f8"
+  },
+  "shared/src/commonMain/kotlin/org/amrg2/mylinks/GreetingUtil.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.793694,
+    "ast_hash": "bd3c03dd19558021b8b8a5954198f479",
+    "semantic_hash": "bd3c03dd19558021b8b8a5954198f479"
+  },
+  "shared/src/commonMain/kotlin/org/amrg2/mylinks/Platform.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7936978,
+    "ast_hash": "291eea17f2758d954f9e761b992735c3",
+    "semantic_hash": "291eea17f2758d954f9e761b992735c3"
+  },
+  "shared/src/commonTest/kotlin/org/amrg2/mylinks/SharedCommonTest.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7937007,
+    "ast_hash": "8c0a9423b3d28a37edde9547e308f766",
+    "semantic_hash": "8c0a9423b3d28a37edde9547e308f766"
+  },
+  "shared/src/iosMain/kotlin/org/amrg2/mylinks/MainViewController.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7937033,
+    "ast_hash": "b8bcec2a18a42efb6fb27c12d1058964",
+    "semantic_hash": "b8bcec2a18a42efb6fb27c12d1058964"
+  },
+  "shared/src/iosMain/kotlin/org/amrg2/mylinks/Platform.ios.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7937067,
+    "ast_hash": "067d418febd9f45f4ba21e3e912820aa",
+    "semantic_hash": "067d418febd9f45f4ba21e3e912820aa"
+  },
+  "shared/src/iosTest/kotlin/org/amrg2/mylinks/SharedLogicIOSTest.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.79371,
+    "ast_hash": "3e28911408bd5f751e21cfb17116c709",
+    "semantic_hash": "3e28911408bd5f751e21cfb17116c709"
+  },
+  "shared/src/jvmMain/kotlin/org/amrg2/mylinks/Platform.jvm.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7937129,
+    "ast_hash": "b8040c074b8545b52851e6ee2ee3ec29",
+    "semantic_hash": "b8040c074b8545b52851e6ee2ee3ec29"
+  },
+  "shared/src/jvmTest/kotlin/org/amrg2/mylinks/SharedLogicDesktopTest.kt": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.793715,
+    "ast_hash": "346e5d661703121c134344ae0d667ca4",
+    "semantic_hash": "346e5d661703121c134344ae0d667ca4"
+  },
+  "PROJECT.md": {
+    "mtime": 1795918863.211496,
+    "seen": 1796022540.7937179,
+    "ast_hash": "b9648bda392aa2b6d58c264dfd7e69da",
+    "semantic_hash": "b9648bda392aa2b6d58c264dfd7e69da"
+  },
+  "README.md": {
+    "mtime": 1795979032.0,
+    "seen": 1796022540.7937217,
+    "ast_hash": "586b82814ca5cef05b09fbb916c44a3a",
+    "semantic_hash": "586b82814ca5cef05b09fbb916c44a3a"
+  }
+}
